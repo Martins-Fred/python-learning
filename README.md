@@ -1,0 +1,1 @@
+This project taught me how to create context pairs using nested for loops, range(), len() and append().
