@@ -1,0 +1,1 @@
+A simple Python while loop that prints 1, 2, and 3, then stops when number becomes 4.
