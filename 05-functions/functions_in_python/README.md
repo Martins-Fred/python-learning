@@ -46,6 +46,8 @@ python main.py
 | `insert.py` | Inserting an item into a list |
 | `list.py` | Reading list items by positive and negative indexes |
 | `list2.py` | Accessing items from a list of colors |
+| `pop.py` | Removing an item at a specific list index with `pop()` |
+| `remove.py` | Removing an item by value with `remove()` |
 
 ## Project Structure
 
@@ -58,6 +60,8 @@ functions_in_python/
 ├── list2.py
 ├── main.py
 ├── multiple.py
+├── pop.py
+├── remove.py
 ├── return.py
 ├── student_info.py
 ├── variable.py
