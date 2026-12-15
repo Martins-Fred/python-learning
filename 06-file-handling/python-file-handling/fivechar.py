@@ -1,0 +1,10 @@
+file = open("coding.txt", "r")
+content = file.read()
+content_length = len(content)
+print(content[:5]) 
+file.close()
+
+# file = open("coding.txt", "r")
+# content = file.read(5)
+# print(content)
+# file.close()

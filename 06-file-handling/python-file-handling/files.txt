@@ -1,0 +1,7 @@
+.txt = text file, example - game.txt
+
+.csv = comma separated values, examples budget.csv
+
+.json = structure data used in almost all programing languages
+
+.py = python file, exmple main.py 
