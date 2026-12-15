@@ -1,2 +1,3 @@
 # python-learning
-Learning Python from first principles.
+
+I'm learning Python from first principles through practical exercises.
