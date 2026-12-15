@@ -1,0 +1,1 @@
+I created a Python program that splits text into lowercase words using .lower(), .replace() and .split().
