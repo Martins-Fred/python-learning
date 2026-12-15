@@ -1,0 +1,1 @@
+This project taught me how to write a list of strings into a text file, one line at a time, using a for loop, with open(), UTF-8 encoding and f.write().
