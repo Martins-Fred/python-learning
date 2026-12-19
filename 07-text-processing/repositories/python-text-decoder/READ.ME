@@ -1,0 +1,1 @@
+I created a Python program that replaces each number with its corresponding word, the exact reverse of encode().
