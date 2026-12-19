@@ -1,0 +1,1 @@
+This project taught me how to find the n entries with the largest values in a dictionary using a while loop, a for loop, len(), an if statement, append() and remove().

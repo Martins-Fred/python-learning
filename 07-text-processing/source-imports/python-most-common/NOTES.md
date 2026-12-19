@@ -1,0 +1,1 @@
+At first I struggled with writing a list containing tuples and thought .items() counted dictionary entries, but now I understand that, items() gets the key-value pairs and list() puts them into a list of tuples.
