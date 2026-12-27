@@ -1,1 +1,0 @@
-This project taught me how to take pairs of words and count how many times each pair appears using a dictionary, a for loop and .get().

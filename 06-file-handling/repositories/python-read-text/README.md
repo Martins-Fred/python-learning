@@ -1,1 +1,0 @@
-This project taught me how to read all the text from a file into one string using a with statement, open(), a file path, UTF-8 encoding and f.read().

@@ -1,1 +1,0 @@
-This project taught me how to separate text into a list of lines using the .splitlines() method.
